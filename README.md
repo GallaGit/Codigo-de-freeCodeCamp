@@ -30,3 +30,12 @@
 ### JavaScript
 
 - Variables y cadenas
+
+---
+
+## <p align="center"> Currently </p>
+
+---
+### Python
+
+-Fundamentals
